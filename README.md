@@ -2,7 +2,7 @@
 
 **Real African Horror Stories | Mami Wata, Lagos ATM That Tells Your Death Date, Demon Under The Full Moon**
 
-🌍 Live Website: **https://africanhorror-tales.vercel.app**
+🌍 Live Website: **https://africanhorror-tales-sigma.vercel.app**
 
 > Welcome to the domain of African horror tales... or are they facts? These are not movies. These are stories people swear happened to them in Lagos, in villages, in hostels at 2am. Enter if you dare.
 
@@ -30,8 +30,8 @@ Every full moon, something waits for 8-year-old boys. Don't go outside.
 
 ## 🔗 Links
 
-- Website: https://africanhorror-tales.vercel.app
-- Stories: https://africanhorror-tales.vercel.app/#mami
+- Website: https://africanhorror-tales-sigma.vercel.app
+- Stories: https://africanhorror-tales-sigma.vercel.app/#mami
 
 ## 🏷️ Tags
 
